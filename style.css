@@ -379,4 +379,7 @@ header {
   .footer__text {
     font-size: 0.9em;
   }
+    .menu__item {
+    display: none;
+  }
 }
